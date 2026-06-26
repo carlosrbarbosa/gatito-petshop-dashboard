@@ -39,33 +39,25 @@ O modelo é composto por 3 tabelas:
 
 ## 🖼️ Prévia do dashboard
 
-> Adicione aqui screenshots do relatório. Sugestão de estrutura:
-> 1. Tire um print da página completa do relatório no Power BI Desktop (ou publique no Power BI Service e use a opção "Exportar > PDF/Imagem")
-> 2. Salve em uma pasta `/imagens` no repositório
-> 3. Insira abaixo:
-
-```markdown
-![Visão geral do dashboard](imagens/dashboard-overview.png)
-```
+![Visão geral do dashboard](dashboard-overview.png)
 
 ## 📁 Estrutura do repositório
 
 ```
 gatito-petshop-dashboard/
-├── Gatito_Petshop.pbix
-├── imagens/
-│   └── dashboard-overview.png
+├── Gatito Petshop.pbix
+├── dashboard-overview.png
 └── README.md
 ```
 
 ## 🚀 Como visualizar
 
-1. Baixe o arquivo `Gatito_Petshop.pbix`
+1. Baixe o arquivo `Gatito Petshop.pbix`
 2. Abra com o [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (gratuito)
 3. Interaja com os filtros e slicers para explorar os dados
 
 ## ✍️ Autor
 
-Desenvolvido por **Carlos Rocha Barbosa** como projeto de prática em análise de dados com Power BI.
+Desenvolvido por **Carlos Barbosa** como projeto de prática em análise de dados com Power BI.
 
-[LinkedIn](#) · [GitHub](#)
+[LinkedIn](https://www.linkedin.com/in/crbarbosa/) · [GitHub](https://github.com/carlosrbarbosa)
